@@ -2,7 +2,6 @@
 
 I recently graduated from Oregon State University, earning a Master of Engineering degree in Computer Science 💻. I am passionate about software and web application development, as well as open source.
 
-[![google](https://img.shields.io/badge/Google-white?style=flat&logo=google&color=DB4437&logoColor=white)](mailto:chiay@oregonstate.edu)
 [![outlook](https://img.shields.io/badge/Outlook-white?style=flat&logo=microsoft&color=0078d4&logoColor=white&link=mailto:yixuan_c0206@hotmail.com)](mailto:yixuan_c0206@hotmail.com)
 [![linkedin](https://img.shields.io/badge/Linkedin-white?style=flat&logo=linkedin&color=0e76a8&logoColor=white&link=https://www.linkedin.com/in/yi-xuan-chia-b1067b139)](https://www.linkedin.com/in/yi-xuan-chia-b1067b139)
 [![github](https://img.shields.io/badge/GitHub-white?style=flat&logo=github&color=181717&logoColor=white&link=https://github.com/chiay)](https://github.com/chiay)
