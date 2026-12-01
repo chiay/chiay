@@ -4,7 +4,6 @@ Full-Stack & IT Engineer working somewhere in the **semiconductor industry** —
 
 [![Outlook](https://img.shields.io/badge/Outlook-0078D4?style=flat-square)](mailto:yixuan_c0206@hotmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/yi-xuan-chia-b1067b139)
-[![Website](https://img.shields.io/badge/Website-24292F?style=flat-square)](https://chiay.github.io/)
 
 ```ts
 const yiXuan = {
