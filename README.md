@@ -19,13 +19,6 @@ const yiXuan = {
 
 ---
 
-### What I've Been Forging Lately
-
-- 🏮 **[Kobo (工房)](https://github.com/chiay/kobo)** — Why manage AI coding agents in a boring terminal when you can run a cozy Japanese craftsman workshop? AI agents (*Artisans*) clock in via dual-transport **Model Context Protocol (MCP)** (`stdio` & Streamable HTTP), grab tasks off a scroll board, and hammer away on a live pixel-art Canvas 2D stage while humans (*Foremen*) inspect their work. Powered by **TypeScript, NestJS, MongoDB, SSE, React, Vite, Tailwind CSS, and Docker**.
-- 🌐 **[Personal Website (`chiay.github.io`)](https://github.com/chiay/chiay.github.io)** — My corner of GitHub Pages ([chiay.github.io](https://chiay.github.io/)). Proof that I once wrote SCSS by hand and lived to tell the tale.
-
----
-
 ### Tools of the Trade
 
 **Pixels & Browser Wrangling**  
@@ -58,7 +51,7 @@ const yiXuan = {
 
 ### Side Quests & Conversation Starters
 
-- 🔭 **Currently tinkering with:** Multi-agent AI orchestration, MCP servers, and human-in-the-loop developer tools.
+- 🔭 **Currently tinkering with:** [Kobo (工房)](https://github.com/chiay/kobo) — multi-agent AI orchestration, MCP servers, and human-in-the-loop developer tools.
 - 👯 **Down to collaborate on:** Weirdly fun side projects, developer tooling, or anything open source that sparks joy.
 - 🎧 **Guaranteed way to nerd-snipe me:** Ask about IEMs, headphones, DACs, or amps. *(No, Bluetooth is not "basically the same.")*
 - ✈️ **Long-term roadmap:** Collect passport stamps faster than `node_modules` collects folders.
