@@ -1,53 +1,67 @@
-### Hi there 👋, I'm Yi Xuan.
+### Hi there 👋, I'm Yi Xuan
 
-I recently graduated from Oregon State University, earning a Master of Engineering degree in Computer Science 💻. I am passionate about software and web application development, as well as open source.
+Full-Stack & IT Engineer working somewhere in the **semiconductor industry** — tiny silicon, big enterprise web apps, strict NDAs. By day I keep distributed systems and Kubernetes pods happy; by night I build open-source AI/developer tools and spend an irresponsible amount of time researching portable audio gear.
 
-[![outlook](https://img.shields.io/badge/Outlook-white?style=flat&logo=microsoft&color=0078d4&logoColor=white&link=mailto:yixuan_c0206@hotmail.com)](mailto:yixuan_c0206@hotmail.com)
-[![linkedin](https://img.shields.io/badge/Linkedin-white?style=flat&logo=linkedin&color=0e76a8&logoColor=white&link=https://www.linkedin.com/in/yi-xuan-chia-b1067b139)](https://www.linkedin.com/in/yi-xuan-chia-b1067b139)
-[![github](https://img.shields.io/badge/GitHub-white?style=flat&logo=github&color=181717&logoColor=white&link=https://github.com/chiay)](https://github.com/chiay)
+[![Outlook](https://img.shields.io/badge/Outlook-0078D4?style=flat-square)](mailto:yixuan_c0206@hotmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/yi-xuan-chia-b1067b139)
+[![Website](https://img.shields.io/badge/Website-24292F?style=flat-square)](https://chiay.github.io/)
 
-### Technologies
+```ts
+const yiXuan = {
+  degree: "M.Eng. Computer Science @ Oregon State University",
+  dayJob: "IT & Full-Stack Engineer in the semiconductor industry (that's all the NDA lets me say 🤐)",
+  breadAndButter: ["TypeScript", "React", "Next.js", "Node.js", "Kubernetes"],
+  nightShift: "Foreman of Kobo (工房) — supervising AI agents in a pixel-art workshop",
+  audioSetup: "IEMs + DAC/Amp (please don't ask how much it cost)",
+  lifeGoal: "Leave footprints everywhere on Earth without getting paged",
+};
+```
 
-![python](https://img.shields.io/badge/Python-white?style=flat&logo=python&color=3776ab&logoColor=white)
-![c](https://img.shields.io/badge/C-white?style=flat&logo=c&color=a8b9cc&logoColor=white)
-![c++](https://img.shields.io/badge/C++-white?style=flat&logo=c%2b%2b&color=00599c&logoColor=white)
-![java](https://img.shields.io/badge/Java-white?style=flat&logo=java&color=007396&logoColor=white)
-![html5](https://img.shields.io/badge/HTML5-white?style=flat&logo=html5&color=e34f26&logoColor=white)
-![css3](https://img.shields.io/badge/CSS3-white?style=flat&logo=css3&color=1275b6&logoColor=white)
-![javascript](https://img.shields.io/badge/JavaScript-white?style=flat&logo=javascript&color=f7df1e&logoColor=white)
-![php](https://img.shields.io/badge/PHP-white?style=flat&logo=php&color=777bb4&logoColor=white)
-![react](https://img.shields.io/badge/React%2fReact%20Native-white?style=flat&logo=react&color=61dafb&logoColor=white)
-![mongodb](https://img.shields.io/badge/MongoDB-white?style=flat&logo=mongodb&color=47a248&logoColor=white)
-![json](https://img.shields.io/badge/JSON-white?style=flat&logo=json&color=000000&logoColor=white)
-![git](https://img.shields.io/badge/Git-white?style=flat&logo=git&color=f05032&logoColor=white)
-![mysql](https://img.shields.io/badge/MySQL-white?style=flat&logo=mysql&color=4479a1&logoColor=white)
-![latex](https://img.shields.io/badge/LaTeX-white?style=flat&logo=latex&color=008080&logoColor=white)
-![windows](https://img.shields.io/badge/Windows-white?style=flat&logo=windows&color=0078d6&logoColor=white)
-![linux](https://img.shields.io/badge/Linux-white?style=flat&logo=linux&color=fcc624&logoColor=white)
+---
 
-- 👓 I'm currently looking for an interesting job that can further develope my abilities in the CS field
-- 🔭 I’m currently working on by personal website
-- 🌱 I’m currently learning new technologies like Vue.js, JWT, SCSS, etc.
-- 👯 I’m looking to collaborate on any projects that sound interesting and fun
-- 💬 Ask me about portable audio devices like earphones/headphones, dac, amps, etc.
-- 📫 How to reach me: Find my emails from the badges above
-- ⚡ Fun fact: Travel is my ultimate goal of life. Hopefully I can leave track all over the world one day
+### What I've Been Forging Lately
 
-<img src="https://github-readme-stats.vercel.app/api?username=chiay&&show_icons=true&title_color=40514e&icon_color=30e3ca&text_color=2f89fc&bg_color=f5f5f5&hide=contribs,prs" />
+- 🏮 **[Kobo (工房)](https://github.com/chiay/kobo)** — Why manage AI coding agents in a boring terminal when you can run a cozy Japanese craftsman workshop? AI agents (*Artisans*) clock in via dual-transport **Model Context Protocol (MCP)** (`stdio` & Streamable HTTP), grab tasks off a scroll board, and hammer away on a live pixel-art Canvas 2D stage while humans (*Foremen*) inspect their work. Powered by **TypeScript, NestJS, MongoDB, SSE, React, Vite, Tailwind CSS, and Docker**.
+- 🌐 **[Personal Website (`chiay.github.io`)](https://github.com/chiay/chiay.github.io)** — My corner of GitHub Pages ([chiay.github.io](https://chiay.github.io/)). Proof that I once wrote SCSS by hand and lived to tell the tale.
+
+---
+
+### Tools of the Trade
+
+**Pixels & Browser Wrangling**  
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white)
+
+**Servers, APIs & Agent Whispering**  
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Model Context Protocol](https://img.shields.io/badge/Model_Context_Protocol-181717?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+**Databases, Containers & Keeping Prod Alive**  
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+---
+
+### Side Quests & Conversation Starters
+
+- 🔭 **Currently tinkering with:** Multi-agent AI orchestration, MCP servers, and human-in-the-loop developer tools.
+- 👯 **Down to collaborate on:** Weirdly fun side projects, developer tooling, or anything open source that sparks joy.
+- 🎧 **Guaranteed way to nerd-snipe me:** Ask about IEMs, headphones, DACs, or amps. *(No, Bluetooth is not "basically the same.")*
+- ✈️ **Long-term roadmap:** Collect passport stamps faster than `node_modules` collects folders.
+- 📫 **Say hi:** Grab my email or LinkedIn from the badges up top.
 
 #### Be happy, smile, and live a simple life 😁
-
-<!--
-**chiay/chiay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
